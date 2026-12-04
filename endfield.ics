@@ -32,15 +32,6 @@ DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/I_Dre
 URL:https://endfield.wiki.gg/wiki/I_Dream_of_Honey_Waffles
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Array Building: Mend the Old Gash
-DTSTART;TZID=Asia/Shanghai:20261125T000000
-DTEND;TZID=Asia/Shanghai:20270107T000000
-UID:bd010ab1a895759e9f2487b96e365eb5@endfield-cal
-DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Array
- _Building:_Mend_the_Old_Gash
-URL:https://endfield.wiki.gg/wiki/Array_Building:_Mend_the_Old_Gash
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Caps! Shrooms! FUNGI!
 DTSTART;TZID=Asia/Shanghai:20261125T000000
 DTEND;TZID=Asia/Shanghai:20261224T000000
@@ -48,6 +39,15 @@ UID:963848a3d4595a54fbaf167b64d32538@endfield-cal
 DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Caps!
  _Shrooms!_FUNGI!
 URL:https://endfield.wiki.gg/wiki/Caps!_Shrooms!_FUNGI!
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Array Building: Mend the Old Gash
+DTSTART;TZID=Asia/Shanghai:20261125T000000
+DTEND;TZID=Asia/Shanghai:20270107T000000
+UID:bd010ab1a895759e9f2487b96e365eb5@endfield-cal
+DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Array
+ _Building:_Mend_the_Old_Gash
+URL:https://endfield.wiki.gg/wiki/Array_Building:_Mend_the_Old_Gash
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Season of Scattering
@@ -59,23 +59,22 @@ DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Seaso
 URL:https://endfield.wiki.gg/wiki/Season_of_Scattering
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Workers' Guard: Roll Call
-DTSTART;TZID=Asia/Shanghai:20261216T000000
-DTEND;TZID=Asia/Shanghai:20270107T000000
-UID:e520d9ccf4768c637a4c582356f0836c@endfield-cal
-DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Worke
- rs%27_Guard:_Roll_Call?action=edit&redlink=1
-URL:https://endfield.wiki.gg/wiki/Workers%27_Guard:_Roll_Call?action=edit&
- redlink=1
+SUMMARY:Monumental Revelation: Tyranny
+DTSTART;TZID=Asia/Shanghai:20261202T000000
+DTEND;TZID=Asia/Shanghai:20261209T000000
+UID:cd2d04fd1b83187192b15388e30cc3c6@endfield-cal
+DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Monum
+ ental_Revelation:_Tyranny
+URL:https://endfield.wiki.gg/wiki/Monumental_Revelation:_Tyranny
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:RISE! MEGA ARENA!
+SUMMARY:Season of Wariness
 DTSTART;TZID=Asia/Shanghai:20261216T000000
 DTEND;TZID=Asia/Shanghai:20270107T000000
-UID:21ae69dba5a30775b19cb1678fc36dcd@endfield-cal
-DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/RISE!
- _MEGA_ARENA!
-URL:https://endfield.wiki.gg/wiki/RISE!_MEGA_ARENA!
+UID:44bc0ef76d767ae88ca2b46f1e9da718@endfield-cal
+DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Seaso
+ n_of_Wariness
+URL:https://endfield.wiki.gg/wiki/Season_of_Wariness
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Lucky Carrot's Games of Wonder
@@ -87,13 +86,23 @@ DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Lucky
 URL:https://endfield.wiki.gg/wiki/Lucky_Carrot%27s_Games_of_Wonder
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Season of Wariness
+SUMMARY:RISE! MEGA ARENA!
 DTSTART;TZID=Asia/Shanghai:20261216T000000
 DTEND;TZID=Asia/Shanghai:20270107T000000
-UID:44bc0ef76d767ae88ca2b46f1e9da718@endfield-cal
-DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Seaso
- n_of_Wariness
-URL:https://endfield.wiki.gg/wiki/Season_of_Wariness
+UID:21ae69dba5a30775b19cb1678fc36dcd@endfield-cal
+DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/RISE!
+ _MEGA_ARENA!
+URL:https://endfield.wiki.gg/wiki/RISE!_MEGA_ARENA!
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Workers' Guard: Roll Call
+DTSTART;TZID=Asia/Shanghai:20261216T000000
+DTEND;TZID=Asia/Shanghai:20270107T000000
+UID:e520d9ccf4768c637a4c582356f0836c@endfield-cal
+DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Worke
+ rs%27_Guard:_Roll_Call?action=edit&redlink=1
+URL:https://endfield.wiki.gg/wiki/Workers%27_Guard:_Roll_Call?action=edit&
+ redlink=1
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Endmin! Let's Sort the Prezzies!

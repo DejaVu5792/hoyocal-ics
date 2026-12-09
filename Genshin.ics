@@ -6,16 +6,6 @@ METHOD:PUBLISH
 X-WR-CALDESC:Events\, banners\, and updates for Genshin Impact
 X-WR-CALNAME:Genshin Impact Events
 BEGIN:VEVENT
-SUMMARY:Frames of Fierce Splendor
-DTSTART:20261127T020000Z
-DTEND:20261206T195900Z
-UID:bc76bb4eadc5899775cfc2db0b9c5f4b@hoyo-calendar
-DESCRIPTION:Esfir\, who is always eager to hone her filmmaking skills\, ha
- s invited you and Paimon to work with her. She hopes that\, with your help
- \, she can create something that will lift the spirits of people across Sn
- ezhnaya...\n\n
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Stygian Onslaught
 DTSTART:20261111T020000Z
 DTEND:20261214T195900Z
@@ -38,14 +28,11 @@ DESCRIPTION:The Nail of Retribution has descended\, and the Holy Soil phen
  .\n\n
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Heated Battle Mode: Sprinting Stratagems
-DTSTART:20261121T020000Z
-DTEND:20261206T195900Z
-UID:21e5c13404105741e47214335648c3b5@hoyo-calendar
-DESCRIPTION:In The Cat's Tail\, there will be a regularly scheduled event 
- that uses special Heated Battle Mode rules.\nRules for this period:\nYou a
- nd your opponent will use Character Cards selected on the spot and randoml
- y generated Action Cards to battle.\n\n
+SUMMARY:Ley Line Overflow
+DTSTART:20261206T200000Z
+DTEND:20261213T195900Z
+UID:69eb1de6d7c3b7e732e96a0ab94cba27@hoyo-calendar
+DESCRIPTION:\n\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Forge Realm's Temper: Endless Swarm

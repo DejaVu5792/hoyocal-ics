@@ -62,14 +62,6 @@ UID:0ddcf260b76c2a9cad98406a5e9ec1f0@hoyo-calendar
 DESCRIPTION:\n\n
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Planar Fissure
-DTSTART:20261122T120000Z
-DTEND:20261206T115900Z
-UID:c6cfb3ce2f80474261bb54a793a62def@hoyo-calendar
-DESCRIPTION:During the event\, successfully challenge Simulated Universe o
- r Divergent Universe to earn double Planar Ornaments rewards.\n\n
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Stellar Companions
 DTSTART:20261110T150000Z
 DTEND:20261222T140000Z

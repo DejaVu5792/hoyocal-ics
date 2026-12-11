@@ -32,13 +32,13 @@ DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/I_Dre
 URL:https://endfield.wiki.gg/wiki/I_Dream_of_Honey_Waffles
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Caps! Shrooms! FUNGI!
+SUMMARY:Season of Scattering
 DTSTART;TZID=Asia/Shanghai:20261125T000000
-DTEND;TZID=Asia/Shanghai:20261224T000000
-UID:963848a3d4595a54fbaf167b64d32538@endfield-cal
-DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Caps!
- _Shrooms!_FUNGI!
-URL:https://endfield.wiki.gg/wiki/Caps!_Shrooms!_FUNGI!
+DTEND;TZID=Asia/Shanghai:20261215T000000
+UID:ef8bc0456dc8ca3731e8f445df69b49c@endfield-cal
+DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Seaso
+ n_of_Scattering
+URL:https://endfield.wiki.gg/wiki/Season_of_Scattering
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Array Building: Mend the Old Gash
@@ -50,22 +50,13 @@ DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Array
 URL:https://endfield.wiki.gg/wiki/Array_Building:_Mend_the_Old_Gash
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Season of Scattering
+SUMMARY:Caps! Shrooms! FUNGI!
 DTSTART;TZID=Asia/Shanghai:20261125T000000
-DTEND;TZID=Asia/Shanghai:20261215T000000
-UID:ef8bc0456dc8ca3731e8f445df69b49c@endfield-cal
-DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Seaso
- n_of_Scattering
-URL:https://endfield.wiki.gg/wiki/Season_of_Scattering
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Monumental Revelation: Tyranny
-DTSTART;TZID=Asia/Shanghai:20261202T000000
-DTEND;TZID=Asia/Shanghai:20261209T000000
-UID:cd2d04fd1b83187192b15388e30cc3c6@endfield-cal
-DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Monum
- ental_Revelation:_Tyranny
-URL:https://endfield.wiki.gg/wiki/Monumental_Revelation:_Tyranny
+DTEND;TZID=Asia/Shanghai:20261224T000000
+UID:963848a3d4595a54fbaf167b64d32538@endfield-cal
+DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Caps!
+ _Shrooms!_FUNGI!
+URL:https://endfield.wiki.gg/wiki/Caps!_Shrooms!_FUNGI!
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Season of Wariness

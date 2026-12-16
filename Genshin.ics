@@ -6,39 +6,10 @@ METHOD:PUBLISH
 X-WR-CALDESC:Events\, banners\, and updates for Genshin Impact
 X-WR-CALNAME:Genshin Impact Events
 BEGIN:VEVENT
-SUMMARY:Stygian Onslaught
-DTSTART:20261111T020000Z
-DTEND:20261214T195900Z
-UID:18a4565295a463b625972f451b156729@hoyo-calendar
-DESCRIPTION:A strange Ley Line Disturbance has once again appeared\, this 
- time in Liyue's Sal Terrae. You must breach the depths of this unpredictab
- le Domain\, for only by defeating powerful foes can the turmoil be quelled
- ... Of course\, where danger awaits\, so too do extraordinary treasures...
- \n\n
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Grand Defense: Defy the Unjust Judgment
-DTSTART:20261103T230000Z
-DTEND:20261215T230000Z
-UID:ca93a1f70176bbb8d7afbc4ec9acec13@hoyo-calendar
-DESCRIPTION:The Nail of Retribution has descended\, and the Holy Soil phen
- omenon is spreading across Teyvat\, throwing one region after another into
-  crisis.\nThe seven nations are now joining forces\, mobilizing every reso
- urce at their disposal to push back the disasters erupting on all fronts..
- .\n\n
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Ley Line Overflow
-DTSTART:20261206T200000Z
-DTEND:20261213T195900Z
-UID:69eb1de6d7c3b7e732e96a0ab94cba27@hoyo-calendar
-DESCRIPTION:\n\n
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Forge Realm's Temper: Endless Swarm
-DTSTART:20261103T230000Z
-DTEND:20261215T230000Z
-UID:bc32182d1c525c5e34646eef1570b85f@hoyo-calendar
+SUMMARY:The Forge Realm's Temper: Game of Wits
+DTSTART:20261215T230000Z
+DTEND:20270126T230000Z
+UID:cf00b4db12bb7315d6c466bf4b3e1773@hoyo-calendar
 DESCRIPTION:\n\n
 END:VEVENT
 END:VCALENDAR

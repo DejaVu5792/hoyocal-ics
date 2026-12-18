@@ -6,6 +6,15 @@ METHOD:PUBLISH
 X-WR-CALDESC:Events\, banners\, and updates for Genshin Impact
 X-WR-CALNAME:Genshin Impact Events
 BEGIN:VEVENT
+SUMMARY:A Study in Divergence
+DTSTART:20261218T020000Z
+DTEND:20261227T195900Z
+UID:a5a7276f027ed2047c8d4b7adb6a76fb@hoyo-calendar
+DESCRIPTION:Upon returning to Fontaine\, you run into two old friends from
+  the film industry who are researching a highly practical "Graph Adversari
+ al" logic...\n\n
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:The Forge Realm's Temper: Game of Wits
 DTSTART:20261215T230000Z
 DTEND:20270126T230000Z

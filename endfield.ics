@@ -50,24 +50,6 @@ DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Array
 URL:https://endfield.wiki.gg/wiki/Array_Building:_Mend_the_Old_Gash
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Season of Wariness
-DTSTART;TZID=Asia/Shanghai:20261216T000000
-DTEND;TZID=Asia/Shanghai:20270107T000000
-UID:44bc0ef76d767ae88ca2b46f1e9da718@endfield-cal
-DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Seaso
- n_of_Wariness
-URL:https://endfield.wiki.gg/wiki/Season_of_Wariness
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Lucky Carrot's Games of Wonder
-DTSTART;TZID=Asia/Shanghai:20261216T000000
-DTEND;TZID=Asia/Shanghai:20270107T000000
-UID:858301b714f0e88f6d8d75eef7c72b44@endfield-cal
-DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Lucky
- _Carrot%27s_Games_of_Wonder
-URL:https://endfield.wiki.gg/wiki/Lucky_Carrot%27s_Games_of_Wonder
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:RISE! MEGA ARENA!
 DTSTART;TZID=Asia/Shanghai:20261216T000000
 DTEND;TZID=Asia/Shanghai:20270107T000000
@@ -77,6 +59,15 @@ DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/RISE!
 URL:https://endfield.wiki.gg/wiki/RISE!_MEGA_ARENA!
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Season of Wariness
+DTSTART;TZID=Asia/Shanghai:20261216T000000
+DTEND;TZID=Asia/Shanghai:20270107T000000
+UID:44bc0ef76d767ae88ca2b46f1e9da718@endfield-cal
+DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Seaso
+ n_of_Wariness
+URL:https://endfield.wiki.gg/wiki/Season_of_Wariness
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Workers' Guards: Roll Call
 DTSTART;TZID=Asia/Shanghai:20261216T000000
 DTEND;TZID=Asia/Shanghai:20270107T000000
@@ -84,6 +75,15 @@ UID:d610489a38993d0864d92e23a101e63f@endfield-cal
 DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Worke
  rs%27_Guards:_Roll_Call
 URL:https://endfield.wiki.gg/wiki/Workers%27_Guards:_Roll_Call
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Lucky Carrot's Games of Wonder
+DTSTART;TZID=Asia/Shanghai:20261216T000000
+DTEND;TZID=Asia/Shanghai:20270107T000000
+UID:858301b714f0e88f6d8d75eef7c72b44@endfield-cal
+DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Lucky
+ _Carrot%27s_Games_of_Wonder
+URL:https://endfield.wiki.gg/wiki/Lucky_Carrot%27s_Games_of_Wonder
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Endmin! Let's Sort the Prezzies!

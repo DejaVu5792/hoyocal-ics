@@ -6,66 +6,39 @@ METHOD:PUBLISH
 X-WR-CALDESC:Events\, banners\, and updates for Honkai Star Rail
 X-WR-CALNAME:Honkai Star Rail Events
 BEGIN:VEVENT
-SUMMARY:Realm of the Strange
-DTSTART:20261210T120000Z
-DTEND:20261222T115900Z
-UID:724f598f5479538728f15fe24ae04f45@hoyo-calendar
-DESCRIPTION:During the event\, successfully challenge Caverns of Corrosion
-  to earn double rewards.\n\n
+SUMMARY:Planarcadia Reverie
+DTSTART:20261220T120000Z
+DTEND:20270131T115900Z
+UID:6a9df7fa29b6c6024b31c6d367aab6bd@hoyo-calendar
+DESCRIPTION:A vacation that should've been nothing but relaxing turns into
+  an unforeseen crisis: Wispae sweep across the arcadia\, and travelers fro
+ m afar with their "en-nah" companions stumble onto a stage spiraling out o
+ f control. A crossover ensemble piece is about to resound...\n\n
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:The Fluffy Movie: Overheated
-DTSTART:20261108T120000Z
-DTEND:20261222T115900Z
-UID:2c56678beb023cd99303add3144f3d33@hoyo-calendar
-DESCRIPTION:Finish <i>Fluffy Across the Blue</i> with an unsatisfactory en
- ding? Sorry\, but the greatest and most responsible comic artist\, Blurry_
- QR_Colt\, could never do such a thing. In fact\, she's even going to draw 
- a gourmet theatrical version! She has left behind an inheritance waiting t
- o be claimed. To get your hands on it\, you'll have to first finish this m
- asterpiece. However\, "drawing" comics isn't as simple as you think...\n\n
+SUMMARY:Planar Fissure
+DTSTART:20270103T120000Z
+DTEND:20270117T115900Z
+UID:c6cfb3ce2f80474261bb54a793a62def@hoyo-calendar
+DESCRIPTION:During the event\, successfully challenge Simulated Universe o
+ r Divergent Universe to earn double Planar Ornaments rewards.\n\n
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Interastral Peace Gala: Road to Fame
-DTSTART:20261110T150000Z
-DTEND:20261222T115900Z
-UID:12755d138813319d7ce55a1dfb8e7004@hoyo-calendar
-DESCRIPTION:Want to become the star of the show? Step onto the stage\, tak
- e down your rivals\, and win cheers and applause with your brilliance!\n\n
+SUMMARY:Containment Starts With a Roll
+DTSTART:20270112T200000Z
+DTEND:20270131T115900Z
+UID:1ffaf6fd8af2f78021ce89c36e1200d8@hoyo-calendar
+DESCRIPTION:Numerous items have vanished from the ASC Center\, and the cul
+ prit is actually an ordinary-looking cardboard box? Rely on your masterful
+  dice skills to complete the containment assignment!\n\n
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Relic Recon
-DTSTART:20261108T120000Z
-DTEND:20261222T115900Z
-UID:7c2e57064a585a1dc2924fd19bf39f24@hoyo-calendar
-DESCRIPTION:\n\n
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Aha Reckons You Need This
-DTSTART:20261110T150000Z
-DTEND:20261222T135900Z
-UID:e213dbeca598b7e93645ffbd7894a481@hoyo-calendar
-DESCRIPTION:\n\n
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Magic Invitation
-DTSTART:20261110T150000Z
-DTEND:20261222T135900Z
-UID:2ea82dcee81b889201157970aee300ec@hoyo-calendar
-DESCRIPTION:\n\n
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Affinitive Starveil
-DTSTART:20261110T150000Z
-DTEND:20261222T135900Z
-UID:0ddcf260b76c2a9cad98406a5e9ec1f0@hoyo-calendar
-DESCRIPTION:\n\n
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Stellar Companions
-DTSTART:20261110T150000Z
-DTEND:20261222T140000Z
-UID:9ed96523bc0c32c1540694a0755e14df@hoyo-calendar
-DESCRIPTION:\n\n
+SUMMARY:Ready to Move Out
+DTSTART:20270120T043000Z
+DTEND:20270131T115900Z
+UID:1032b7c98cd2dc008b75bb4135d20b9b@hoyo-calendar
+DESCRIPTION:The door to a new world slowly opens... Challenge designated s
+ tages for a limited time to get early access to some Version 5.0 Relics an
+ d character building materials. Gear up to face the challenges ahead.\n\n
 END:VEVENT
 END:VCALENDAR

@@ -32,15 +32,6 @@ DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/I_Dre
 URL:https://endfield.wiki.gg/wiki/I_Dream_of_Honey_Waffles
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Caps! Shrooms! FUNGI!
-DTSTART;TZID=Asia/Shanghai:20261125T000000
-DTEND;TZID=Asia/Shanghai:20261224T000000
-UID:963848a3d4595a54fbaf167b64d32538@endfield-cal
-DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Caps!
- _Shrooms!_FUNGI!
-URL:https://endfield.wiki.gg/wiki/Caps!_Shrooms!_FUNGI!
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Array Building: Mend the Old Gash
 DTSTART;TZID=Asia/Shanghai:20261125T000000
 DTEND;TZID=Asia/Shanghai:20270107T000000

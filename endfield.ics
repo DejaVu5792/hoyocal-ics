@@ -41,24 +41,6 @@ DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Array
 URL:https://endfield.wiki.gg/wiki/Array_Building:_Mend_the_Old_Gash
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:RISE! MEGA ARENA!
-DTSTART;TZID=Asia/Shanghai:20261216T000000
-DTEND;TZID=Asia/Shanghai:20270107T000000
-UID:21ae69dba5a30775b19cb1678fc36dcd@endfield-cal
-DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/RISE!
- _MEGA_ARENA!
-URL:https://endfield.wiki.gg/wiki/RISE!_MEGA_ARENA!
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Season of Wariness
-DTSTART;TZID=Asia/Shanghai:20261216T000000
-DTEND;TZID=Asia/Shanghai:20270107T000000
-UID:44bc0ef76d767ae88ca2b46f1e9da718@endfield-cal
-DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Seaso
- n_of_Wariness
-URL:https://endfield.wiki.gg/wiki/Season_of_Wariness
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Workers' Guards: Roll Call
 DTSTART;TZID=Asia/Shanghai:20261216T000000
 DTEND;TZID=Asia/Shanghai:20270107T000000
@@ -77,6 +59,24 @@ DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Lucky
 URL:https://endfield.wiki.gg/wiki/Lucky_Carrot%27s_Games_of_Wonder
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:RISE! MEGA ARENA!
+DTSTART;TZID=Asia/Shanghai:20261216T000000
+DTEND;TZID=Asia/Shanghai:20270107T000000
+UID:21ae69dba5a30775b19cb1678fc36dcd@endfield-cal
+DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/RISE!
+ _MEGA_ARENA!
+URL:https://endfield.wiki.gg/wiki/RISE!_MEGA_ARENA!
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Season of Wariness
+DTSTART;TZID=Asia/Shanghai:20261216T000000
+DTEND;TZID=Asia/Shanghai:20270107T000000
+UID:44bc0ef76d767ae88ca2b46f1e9da718@endfield-cal
+DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Seaso
+ n_of_Wariness
+URL:https://endfield.wiki.gg/wiki/Season_of_Wariness
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Endmin! Let's Sort the Prezzies!
 DTSTART;TZID=Asia/Shanghai:20261223T000000
 DTEND;TZID=Asia/Shanghai:20270107T000000
@@ -84,5 +84,14 @@ UID:6ea2556439f2b5a94eea9ad1a26f0a19@endfield-cal
 DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Endmi
  n!_Let%27s_Sort_the_Prezzies!
 URL:https://endfield.wiki.gg/wiki/Endmin!_Let%27s_Sort_the_Prezzies!
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Sanity Supply
+DTSTART;TZID=Asia/Shanghai:20261230T000000
+DTEND;TZID=Asia/Shanghai:20270107T000000
+UID:822498ba2d8777900643889565917966@endfield-cal
+DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Sanit
+ y_Supply
+URL:https://endfield.wiki.gg/wiki/Sanity_Supply
 END:VEVENT
 END:VCALENDAR

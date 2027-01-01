@@ -6,6 +6,15 @@ METHOD:PUBLISH
 X-WR-CALDESC:Events\, banners\, and updates for Genshin Impact
 X-WR-CALNAME:Genshin Impact Events
 BEGIN:VEVENT
+SUMMARY:The Wind's Refrain\, the Flower's Name
+DTSTART:20261231T020000Z
+DTEND:20270117T195900Z
+UID:a7be20e028daa3b4fa46ee8c40bc81e2@hoyo-calendar
+DESCRIPTION:...Just when everyone thought the ordeal of the Hallowing was 
+ behind them\, and they could finally relax and get some much-needed rest..
+ . A letter once again broke the peace of everyday life!\n\n
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Stygian Onslaught
 DTSTART:20261223T020000Z
 DTEND:20270125T195900Z
@@ -15,15 +24,6 @@ DESCRIPTION:A strange Ley Line Disturbance has once again appeared\, this
  le Domain\, for only by defeating powerful foes can the turmoil be quelled
  ... Of course\, where danger awaits\, so too do extraordinary treasures...
  \n\n
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:A Study in Divergence
-DTSTART:20261218T020000Z
-DTEND:20261227T195900Z
-UID:a5a7276f027ed2047c8d4b7adb6a76fb@hoyo-calendar
-DESCRIPTION:Upon returning to Fontaine\, you run into two old friends from
-  the film industry who are researching a highly practical "Graph Adversari
- al" logic...\n\n
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Forge Realm's Temper: Game of Wits

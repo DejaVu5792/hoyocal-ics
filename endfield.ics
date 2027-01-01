@@ -14,24 +14,6 @@ DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Meeti
 URL:https://endfield.wiki.gg/wiki/Meeting_You_in_the_World_o%27Shrooms
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Roaming Wilderpaw
-DTSTART;TZID=Asia/Shanghai:20261125T000000
-DTEND;TZID=Asia/Shanghai:20270107T000000
-UID:9eb6503c2e3cdc89c6ec01001b34e2a6@endfield-cal
-DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Roami
- ng_Wilderpaw
-URL:https://endfield.wiki.gg/wiki/Roaming_Wilderpaw
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:I Dream of Honey Waffles
-DTSTART;TZID=Asia/Shanghai:20261125T000000
-DTEND;TZID=Asia/Shanghai:20270107T000000
-UID:c44ef4503e9780311ea54c8fd95b92be@endfield-cal
-DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/I_Dre
- am_of_Honey_Waffles
-URL:https://endfield.wiki.gg/wiki/I_Dream_of_Honey_Waffles
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Array Building: Mend the Old Gash
 DTSTART;TZID=Asia/Shanghai:20261125T000000
 DTEND;TZID=Asia/Shanghai:20270107T000000
@@ -50,13 +32,13 @@ DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Worke
 URL:https://endfield.wiki.gg/wiki/Workers%27_Guards:_Roll_Call
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Lucky Carrot's Games of Wonder
+SUMMARY:Season of Wariness
 DTSTART;TZID=Asia/Shanghai:20261216T000000
 DTEND;TZID=Asia/Shanghai:20270107T000000
-UID:858301b714f0e88f6d8d75eef7c72b44@endfield-cal
-DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Lucky
- _Carrot%27s_Games_of_Wonder
-URL:https://endfield.wiki.gg/wiki/Lucky_Carrot%27s_Games_of_Wonder
+UID:44bc0ef76d767ae88ca2b46f1e9da718@endfield-cal
+DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Seaso
+ n_of_Wariness
+URL:https://endfield.wiki.gg/wiki/Season_of_Wariness
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:RISE! MEGA ARENA!
@@ -68,13 +50,13 @@ DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/RISE!
 URL:https://endfield.wiki.gg/wiki/RISE!_MEGA_ARENA!
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Season of Wariness
+SUMMARY:Lucky Carrot's Games of Wonder
 DTSTART;TZID=Asia/Shanghai:20261216T000000
 DTEND;TZID=Asia/Shanghai:20270107T000000
-UID:44bc0ef76d767ae88ca2b46f1e9da718@endfield-cal
-DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Seaso
- n_of_Wariness
-URL:https://endfield.wiki.gg/wiki/Season_of_Wariness
+UID:858301b714f0e88f6d8d75eef7c72b44@endfield-cal
+DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Lucky
+ _Carrot%27s_Games_of_Wonder
+URL:https://endfield.wiki.gg/wiki/Lucky_Carrot%27s_Games_of_Wonder
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Endmin! Let's Sort the Prezzies!
@@ -86,6 +68,15 @@ DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Endmi
 URL:https://endfield.wiki.gg/wiki/Endmin!_Let%27s_Sort_the_Prezzies!
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Anniversary Monthly Pass
+DTSTART;TZID=Asia/Shanghai:20261227T000000
+DTEND;TZID=Asia/Shanghai:20270201T000000
+UID:b9fe3ecb3f2345f583f3ed8acb04702b@endfield-cal
+DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Anniv
+ ersary_Monthly_Pass
+URL:https://endfield.wiki.gg/wiki/Anniversary_Monthly_Pass
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Sanity Supply
 DTSTART;TZID=Asia/Shanghai:20261230T000000
 DTEND;TZID=Asia/Shanghai:20270107T000000
@@ -93,5 +84,14 @@ UID:822498ba2d8777900643889565917966@endfield-cal
 DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Sanit
  y_Supply
 URL:https://endfield.wiki.gg/wiki/Sanity_Supply
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Pallid Anomaly
+DTSTART;TZID=Asia/Shanghai:20261231T000000
+DTEND;TZID=Asia/Shanghai:20270107T000000
+UID:44dfd0c5bb76fdc02d439f22b0a5ab94@endfield-cal
+DESCRIPTION:Source: wiki.gg\n\nSource: https://endfield.wiki.gg/wiki/Palli
+ d_Anomaly
+URL:https://endfield.wiki.gg/wiki/Pallid_Anomaly
 END:VEVENT
 END:VCALENDAR
